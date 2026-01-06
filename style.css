@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lightgray;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    flex-direction: column;
+    height: 100vh;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 100px;
+}
+
+#movieContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+#reviewContiner {
+    display: block;
+    background-color: white;
+    padding: 20px;
+    border: 5px;
+    justify-content: center;
+}
+
+#movieInfo {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    color: black;
+    text-align: left;
+}
+
+#search {
+    border-radius: 0 5px 5px 0;
+    padding: 4px;
+    width: 80%;
+    margin: auto;
+    height: 40px;
+    font-size: 20px;
+}
+
+#submit {
+    padding: 6px;
+    font-size: 21px;
+    cursor: pointer;
+    width: 6em;
+    border-radius: 2px;
+}
+
+#submit:hover {
+    background-color: darkgray;
+}
+
+.text-box {
+    background-color: white;
+    padding: 20px;
+    color: black;
+    text-align: left;
+}
+
+#movie-imd {
+    width: 200px;
+    border: 5px solid;
+
+}
